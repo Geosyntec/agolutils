@@ -1,7 +1,7 @@
 from pathlib import Path
 
 from docx.shared import Inches, Mm
-from docxtpl import DocxTemplate, InlineImage
+from docform import DocxTemplate, InlineImage
 from jinja2.exceptions import TemplateSyntaxError
 from PIL import Image, ImageOps
 

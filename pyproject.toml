@@ -14,7 +14,7 @@ dependencies = [
     "python_dotenv",
     "pyyaml",
     "typer",
-    "docxtpl",
+    "docform",
     "pytz",
     "pywin32",
     "pillow",
